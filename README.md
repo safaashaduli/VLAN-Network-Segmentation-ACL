@@ -33,5 +33,20 @@ The network contains three departments:
 ## Testing
 Ping tests were performed to verify successful and restricted communication between departments.
 
+## Testing Results
+
+The following connectivity tests were performed:
+
+| Source | Destination | Result |
+|---|---|---|
+| HR | Finance | Blocked |
+| Finance | HR | Blocked |
+| HR | IT | Allowed |
+| Finance | IT | Allowed |
+| IT | HR | Allowed |
+| IT | Finance | Allowed |
+
+The results confirm that communication between HR and Finance is restricted, while communication with the IT department is permitted.
+
 ## Conclusion
 Successfully implemented a segmented departmental network with controlled communication using VLANs and Extended ACLs in Cisco Packet Tracer.
